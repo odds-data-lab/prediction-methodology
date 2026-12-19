@@ -28,3 +28,11 @@ Educational content for adults (18+). Bet responsibly.
 
 Spanish analysis and public record: https://1xbetpicks.com/es/
 Homepage: https://1xbetpicks.com/
+
+## Topics covered
+
+Football and NBA predictions with data, odds explained, Asian
+handicap, over/under markets, no-vig probability, expected value,
+closing line value (CLV), Liga MX, Premier League, LaLiga and NBA.
+Open methodology: match selection, factors, pre-match logging and
+post-match review, losses published alongside wins.

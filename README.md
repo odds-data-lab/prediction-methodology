@@ -72,3 +72,12 @@ Contenido educativo para mayores de 18 años. Juega con responsabilidad.
 Análisis y registro público: https://1xbetpicks.com/es/
 Página principal (EN): https://1xbetpicks.com/
 Videos: https://www.youtube.com/@1xbetpicks
+
+## Temas que cubre este repositorio
+
+Pronósticos de fútbol y NBA con datos, momios y cuotas explicadas,
+hándicap asiático, over/under (más de 2.5 goles), probabilidad sin
+margen (no-vig), valor esperado, CLV (closing line value), Liga MX,
+Premier League, LaLiga y NBA. Método abierto: selección de partidos,
+factores, registro previo al partido y revisión posterior, con las
+derrotas publicadas igual que las victorias.
